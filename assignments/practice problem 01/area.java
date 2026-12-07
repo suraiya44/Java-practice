@@ -1,4 +1,5 @@
-class area {
+class area 
+{
      public static void main(String[] args) 
     {
         double h= 2.00;
